@@ -1,2 +1,0 @@
-# sistema_de_gestion_de_inventario-sanabria_gabriela_soledad
-Entrega recuperatorio segundo parcial Programación I
